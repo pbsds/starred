@@ -35,7 +35,6 @@
 - [Nim](#nim)
 - [Nix](#nix)
 - [OCaml](#ocaml)
-- [Objective-C](#objective-c)
 - [OpenSCAD](#openscad)
 - [Others](#others)
 - [PHP](#php)
@@ -130,6 +129,7 @@
 - [xemu-project/xemu](https://github.com/xemu-project/xemu) - Original Xbox Emulator for Windows, macOS, and Linux (Active Development)
 - [ReimuNotMoe/ydotool](https://github.com/ReimuNotMoe/ydotool) - Generic command-line automation tool
 - [debauchee/barrier](https://github.com/debauchee/barrier) - Open-source KVM software
+- [darlinghq/darling](https://github.com/darlinghq/darling) - Darwin/macOS emulation layer for Linux
 - [libvips/nip2](https://github.com/libvips/nip2) - A spreadsheet-like GUI for libvips.
 - [YosysHQ/fpga-toolchain](https://github.com/YosysHQ/fpga-toolchain) - Multi-platform nightly builds of open source FPGA tools
 - [carlini/printf-tac-toe](https://github.com/carlini/printf-tac-toe) - tic-tac-toe in a single call to printf
@@ -596,10 +596,6 @@
 ## OCaml 
 
 - [comby-tools/comby](https://github.com/comby-tools/comby) - A code rewrite tool for structural search and replace that supports ~every language.
-
-## Objective-C 
-
-- [darlinghq/darling](https://github.com/darlinghq/darling) - Darwin/macOS emulation layer for Linux
 
 ## OpenSCAD 
 
