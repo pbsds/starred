@@ -1268,7 +1268,7 @@
 ## opengl 
 
 - [google/filament](https://github.com/google/filament) - Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2
-- [moderngl/moderngl](https://github.com/moderngl/moderngl) - Modern OpenGL binding for Python. No dependencies, headless rendering, compute shaders. Subset runs in the browser via Pyodide + WebGL2.
+- [moderngl/moderngl](https://github.com/moderngl/moderngl) - Modern OpenGL binding for Python. No dependencies, headless rendering, compute shaders, subset runs in the browser.
 - [ptitSeb/gl4es](https://github.com/ptitSeb/gl4es) - GL4ES is a OpenGL 2.1/1.5 to GL ES 2.0/1.1 translation library, with support for Pandora, ODroid, OrangePI, CHIP, Raspberry PI, Android, Emscripten and AmigaOS4.
 - [Almamu/linux-wallpaperengine](https://github.com/Almamu/linux-wallpaperengine) - Wallpaper Engine backgrounds for Linux!
 - [sutne-NTNU/TDT4230-Graphics-and-Visualization](https://github.com/sutne-NTNU/TDT4230-Graphics-and-Visualization) - 2022 Spring Semester. Assignments and Project in the course.
@@ -1858,7 +1858,7 @@
 - [pocketpy/pocketpy](https://github.com/pocketpy/pocketpy) - Portable Python 3.x Interpreter in Modern C
 - [fwilliams/point-cloud-utils](https://github.com/fwilliams/point-cloud-utils) - An easy-to-use Python library for processing and manipulating 3D point clouds and meshes.
 - [hoh/nix-manipulator](https://github.com/hoh/nix-manipulator) - Parse, manipulate, and reconstruct Nix source code with high-level abstractions.
-- [moderngl/moderngl](https://github.com/moderngl/moderngl) - Modern OpenGL binding for Python. No dependencies, headless rendering, compute shaders. Subset runs in the browser via Pyodide + WebGL2.
+- [moderngl/moderngl](https://github.com/moderngl/moderngl) - Modern OpenGL binding for Python. No dependencies, headless rendering, compute shaders, subset runs in the browser.
 - [NVIDIA/warp](https://github.com/NVIDIA/warp) - A Python framework for GPU-accelerated simulation, robotics, and machine learning.
 - [t184256/nixpkgs-python-importer](https://github.com/t184256/nixpkgs-python-importer) - Violate Nix philosophy, install Python packages mid-session with `from nixpkgs.scipy import scipy`.
 - [marimo-team/marimo](https://github.com/marimo-team/marimo) - The reactive Python notebook: pair program with agents, execute as a script, share as an app, and version with Git.
