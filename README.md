@@ -1008,6 +1008,7 @@
 
 ## Shell 
 
+- [iedame/npb-gha](https://github.com/iedame/npb-gha) - Run npb on nixpkgs pull requests in GitHub Actions
 - [YosysHQ/oss-cad-suite-build](https://github.com/YosysHQ/oss-cad-suite-build) - Multi-platform nightly builds of open source digital design and verification tools
 - [jonhermansen/darnix](https://github.com/jonhermansen/darnix) - Darwin system built with Nix
 - [VHSgunzo/runimage](https://github.com/VHSgunzo/runimage) - Portable single-file linux container
